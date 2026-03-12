@@ -1,0 +1,205 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   }
+   section{
+    background-attachment: fixed;
+   }
+   body{
+    overflow-x: hidden;
+   }
+#one{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    background-image: url("stadium.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+#logo{
+    height: 45px;
+    width: 45px;
+    position: absolute;
+    left: 15px;
+    top: 7px;
+}
+a{
+    top: 8px;
+    margin-right: 200px;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 20px;
+    transition-duration: 0.4s;
+    padding-left: 15px;
+}
+button{
+    background-color: #1cabc1;
+    height: 25px;
+    width: 70px;
+    transition-duration: 0.4s;
+}
+#topic{
+    color: rgba(227,6,19,255);
+    font-size: 35px;
+    position: relative;
+    left: 70px;
+    top: 7px;
+}
+input{
+    height: 20px;
+    width: 150px;
+}
+#register{
+    background-color: #0f1111;
+    color: white;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    height: 25px;
+    width: 90px;
+    border: 2px solid white;
+    border-radius: 10px;
+    text-align: center;
+}
+#register:hover {
+    background-color: #f43308;
+    color: white;
+}
+
+#search:hover{
+    background-color: aliceblue;
+    color: #f43308;
+}
+#welcome{
+    color:yellow ;
+    position: absolute;
+    top: 120px;
+    left: 110px;
+    font-size: 47px;
+    text-shadow: 4px 4px 3px darkgreen;
+}
+#title{
+    position: absolute;
+    left: 110px;
+    top: 265px;
+    color: white;
+    font-size: 30px;
+}
+#About{
+    font-size: 50px;
+    position: relative;
+    color: yellow;
+    font-weight: 100;
+    left: 930px;
+    top: 210px;
+    text-shadow: 3px 3px 3px rgb(160, 3, 13);
+}
+#about{
+    color: white;
+    position: relative;
+    left: 850px;
+    top: 230px;
+    font-size: 22px;
+    line-height: 26px;
+    text-shadow: 3px 3px 3px rgb(12, 14, 0);
+}
+#two{
+    height: 100vh;
+    background-image:url(glow.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#pool{
+    height: 640px;
+    width: 360px;
+    position: relative;
+    left: 100px;
+    top: -180px;
+    border-radius: 8px;
+}
+#court{
+    height: 592px;
+    width: 333px;
+    position: relative;
+    left: -8px;
+    top: -205px;
+    border-radius: 8px;
+}
+#three{
+    background-image: url("3rdbg.jpg");
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: black;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    #pg3h {
+        text-align: center;
+        padding: 20px;
+    
+        color: white;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .gallery-item {
+        position: relative; 
+        overflow: hidden;
+        border-radius: 6px;
+        box-shadow: 0 7px 15px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease; 
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.3s ease; 
+    }
+
+    .gallery-item:hover {
+        transform: scale(1.05); 
+    }
+
+    .gallery-item:hover img {
+        transform: scale(1.1); 
+    }
+
+   
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.6);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        transition: opacity 0.3s ease; 
+    }
+
+    .gallery-item:hover .overlay {
+        opacity: 1; 
+    }
+
+    .overlay-text {
+        font-size: 18px;
+        text-align: center;
+        padding: 10px;
+    }
+
